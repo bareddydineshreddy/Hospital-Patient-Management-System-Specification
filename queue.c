@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include "headers.h"
 
-int *q, front=-1, rear=-1;
+int *q=NULL, front=-1, rear=-1;
 
 
 void queue(int x) {
