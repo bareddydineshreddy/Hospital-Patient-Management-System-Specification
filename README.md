@@ -176,7 +176,6 @@ rm -f *.o min
 
 - Patient data is stored in RAM and is lost when the program exits.
 - The program is a data-structure demonstration and does not provide database storage, authentication, billing, prescriptions, or real clinical workflows.
-- The consultation stack records patients sent from the waiting queue; it does not perform or verify a medical consultation.
 
 ## Author
 
