@@ -94,23 +94,24 @@ flowchart LR
 Hospital-Patient-Management-System-Specification/
 ├── Documentation/
 │   └── Hospital_Patient_Management_System_Specification.pdf
-├── headers.h
-├── main.c
-├── linked_list.c
-├── queue.c
-├── stack.c
-├── makefile
+├── Source_Code/
+│   ├── headers.h
+│   ├── main.c
+│   ├── linked_list.c
+│   ├── queue.c
+│   ├── stack.c
+│   └── makefile
 └── README.md
 ```
 
 | File | Purpose |
 |---|---|
-| `main.c` | Displays the menu and controls the program using a switch statement. |
-| `headers.h` | Contains function declarations shared by the source files. |
-| `linked_list.c` | Registers, stores, displays, searches, and frees patient records. |
-| `queue.c` | Maintains the FIFO waiting list of patient IDs. |
-| `stack.c` | Stores patient IDs removed from the waiting queue and displays them in LIFO order. |
-| `makefile` | Compiles the source files and links the executable. |
+| `Source_Code/main.c` | Displays the menu and controls the program using a switch statement. |
+| `Source_Code/headers.h` | Contains function declarations shared by the source files. |
+| `Source_Code/linked_list.c` | Registers, stores, displays, searches, and frees patient records. |
+| `Source_Code/queue.c` | Maintains the FIFO waiting list of patient IDs. |
+| `Source_Code/stack.c` | Stores patient IDs removed from the waiting queue and displays them in LIFO order. |
+| `Source_Code/makefile` | Compiles the source files and links the executable. |
 | `Documentation/` | Contains the project specification document. |
 
 ## How to Build and Run
@@ -128,13 +129,14 @@ sudo apt install build-essential
 
 ### Compile
 
-Open a terminal in the project directory and run:
+Open a terminal in the project directory and enter the source folder:
 
 ```bash
+cd Source_Code
 make
 ```
 
-The Makefile builds the executable named `min`.
+The Makefile builds the executable named `min` inside the `Source_Code/` folder.
 
 ### Run
 
@@ -144,7 +146,7 @@ The Makefile builds the executable named `min`.
 
 ### Clean generated files
 
-The current Makefile does not define a `clean` target. To remove generated object files and the executable manually, run:
+The current Makefile does not define a `clean` target. From inside `Source_Code/`, remove generated object files and the executable with:
 
 ```bash
 rm -f *.o min
